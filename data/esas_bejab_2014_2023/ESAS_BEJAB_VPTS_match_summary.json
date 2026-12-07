@@ -1,0 +1,225 @@
+{
+  "radar_station": "BEJAB",
+  "spatial_filter": "ESAS observation positions 5-35 km from BEJAB",
+  "primary_bird_filter": "bird records; ObservationDistance=F (flying); Transect=True",
+  "time_match": "same UTC 15-minute bin; VPTS 0-<2000 m valid non-gap layers, 200-m layer integration",
+  "campaigns_with_positions_2014_2023": 154,
+  "distinct_survey_dates_with_birds": 150,
+  "surveyed_position_date_bins": 2204,
+  "exactly_matched_bins_as_share_of_survey_bins": 0.661978221415608,
+  "primary_flight_observation_records": 3536,
+  "primary_flight_individual_counts_not_unique": 5207.0,
+  "primary_flight_dates": 146,
+  "primary_flight_campaigns": 150,
+  "vpts_days_available": 116,
+  "matched_15min_bins": 1459,
+  "matched_survey_dates": 112,
+  "matched_flight_observation_records": 2258,
+  "matched_flight_counts_not_unique": 3418.0,
+  "median_valid_radar_height_layers_of_10": 10.0,
+  "matched_campaign_dates": 112,
+  "survey effort and count correlations (exploratory, not calibration)": {
+    "all same-time bins": {
+      "n_bins": 1459,
+      "rho": 0.00399969470157985,
+      "p": 0.8786778884086044
+    },
+    "all same-time bins; date-cluster bootstrap 95% CI": {
+      "clusters": 112,
+      "reps": 3000,
+      "ci95": [
+        -0.0741353152650224,
+        0.08237217279421033
+      ]
+    },
+    "bins with one or more in-transect flying bird records": {
+      "n_bins": 817,
+      "rho": 0.03177409608191608,
+      "p": 0.3643834112028857
+    },
+    "daily means": {
+      "n_bins": 112,
+      "rho": 0.05789190441199785,
+      "p": 0.544311610654976
+    }
+  },
+  "period-specific checks": {
+    "2014-2019": {
+      "survey_bins": 1311,
+      "matched_bins": 837,
+      "matched_bin_share": 0.6384439359267735,
+      "matched_dates": 67,
+      "matched_flight_records": 1081,
+      "matched_flight_counts_not_unique": 1731.0,
+      "all_matched_bins_correlation": {
+        "n_bins": 837,
+        "rho": -0.04786574632787989,
+        "p": 0.16650389631632787
+      },
+      "date-cluster_bootstrap_95_CI": {
+        "clusters": 67,
+        "reps": 3000,
+        "ci95": [
+          -0.12712065906160702,
+          0.033543693140622693
+        ]
+      },
+      "daily_means_correlation": {
+        "n_bins": 67,
+        "rho": 0.012531428353356685,
+        "p": 0.9198300976865547
+      }
+    },
+    "2020-2023": {
+      "survey_bins": 893,
+      "matched_bins": 622,
+      "matched_bin_share": 0.696528555431131,
+      "matched_dates": 45,
+      "matched_flight_records": 1177,
+      "matched_flight_counts_not_unique": 1687.0,
+      "all_matched_bins_correlation": {
+        "n_bins": 622,
+        "rho": 0.06487006863407527,
+        "p": 0.10602876974464369
+      },
+      "date-cluster_bootstrap_95_CI": {
+        "clusters": 45,
+        "reps": 3000,
+        "ci95": [
+          -0.06864492031804684,
+          0.18839082310679053
+        ]
+      },
+      "daily_means_correlation": {
+        "n_bins": 45,
+        "rho": 0.05204387499117694,
+        "p": 0.7342128875644618
+      }
+    },
+    "2014-2023": {
+      "survey_bins": 2204,
+      "matched_bins": 1459,
+      "matched_bin_share": 0.661978221415608,
+      "matched_dates": 112,
+      "matched_flight_records": 2258,
+      "matched_flight_counts_not_unique": 3418.0,
+      "all_matched_bins_correlation": {
+        "n_bins": 1459,
+        "rho": 0.00399969470157985,
+        "p": 0.8786778884086044
+      },
+      "date-cluster_bootstrap_95_CI": {
+        "clusters": 112,
+        "reps": 3000,
+        "ci95": [
+          -0.0741353152650224,
+          0.08237217279421033
+        ]
+      },
+      "daily_means_correlation": {
+        "n_bins": 112,
+        "rho": 0.05789190441199785,
+        "p": 0.544311610654976
+      }
+    }
+  },
+  "direction": {
+    "matched_direction_bins": 332,
+    "direction_record_counts": 789,
+    "median_absolute_difference_deg": 105.59138841250702,
+    "within_22_5_deg": 0.10240963855421686,
+    "within_45_deg": 0.20783132530120482,
+    "within_90_deg": 0.43373493975903615,
+    "caution": "Direction comparison is exploratory; ESAS travel direction semantics and reference frame require confirmation from ICES metadata, and radar vector is a bulk atmospheric profile rather than an individual track."
+  },
+  "campaign sampling metadata": {
+    "samplingMethod": {
+      "1": 154
+    },
+    "platformClass": {
+      "30": 154
+    },
+    "transectWidth_m": {
+      "300": 154
+    },
+    "primarySampling": {
+      "true": 154
+    }
+  },
+  "ESAS definitions": {
+    "samplingMethod_1": "ship-based transect with distance estimation and snapshot for flying birds",
+    "platformClass_30": "ship",
+    "transectWidth_m": "300",
+    "ObservationDistance_F": "flying, no contact with water",
+    "Count": "count or estimate, not corrected for distance; repeated position bins are not unique individuals"
+  },
+  "caveats": [
+    "ESAS counts are survey detections/estimates in sampled transect bins, not unique seasonal migrants.",
+    "The comparison is a regional radar–ship survey cross-check, not a site-specific ground-truth calibration for offshore farm 615/NLDHL.",
+    "Survey lines within the radar annulus are not identical to each wind-farm footprint; do not use these counts directly as annual deaths.",
+    "VPTS daily public files were unavailable for some survey dates; see historical_and_recent_VPTS_download_summary.json.",
+    "No attempt is made to infer collision mortality from the ESAS/VPTS comparison alone."
+  ],
+  "data_window_by_year": {
+    "2014": {
+      "survey_bins": 316,
+      "matched_bins": 214,
+      "matched_dates": 19,
+      "matched_flight_counts_not_unique": 517.0
+    },
+    "2015": {
+      "survey_bins": 231,
+      "matched_bins": 135,
+      "matched_dates": 9,
+      "matched_flight_counts_not_unique": 304.0
+    },
+    "2016": {
+      "survey_bins": 245,
+      "matched_bins": 136,
+      "matched_dates": 9,
+      "matched_flight_counts_not_unique": 284.0
+    },
+    "2017": {
+      "survey_bins": 204,
+      "matched_bins": 106,
+      "matched_dates": 8,
+      "matched_flight_counts_not_unique": 167.0
+    },
+    "2018": {
+      "survey_bins": 142,
+      "matched_bins": 124,
+      "matched_dates": 12,
+      "matched_flight_counts_not_unique": 225.0
+    },
+    "2019": {
+      "survey_bins": 173,
+      "matched_bins": 122,
+      "matched_dates": 10,
+      "matched_flight_counts_not_unique": 234.0
+    },
+    "2020": {
+      "survey_bins": 124,
+      "matched_bins": 111,
+      "matched_dates": 6,
+      "matched_flight_counts_not_unique": 266.0
+    },
+    "2021": {
+      "survey_bins": 171,
+      "matched_bins": 133,
+      "matched_dates": 8,
+      "matched_flight_counts_not_unique": 238.0
+    },
+    "2022": {
+      "survey_bins": 322,
+      "matched_bins": 152,
+      "matched_dates": 15,
+      "matched_flight_counts_not_unique": 372.0
+    },
+    "2023": {
+      "survey_bins": 276,
+      "matched_bins": 226,
+      "matched_dates": 16,
+      "matched_flight_counts_not_unique": 811.0
+    }
+  }
+}

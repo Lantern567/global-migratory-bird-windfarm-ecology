@@ -1,0 +1,47 @@
+{
+  "campaigns_queried": 93,
+  "campaign_query_failures": [],
+  "ring_positions": 8518,
+  "observation_records_in_ring": 19305,
+  "bird_records_in_ring": 19305,
+  "bird_count_all": 90515.0,
+  "flying_bird_records_all_transect_status": 12130,
+  "flying_bird_counts_all_transect_status": 24245.0,
+  "primary_flight_records": 1763,
+  "primary_flight_counts_not_unique": 2620.0,
+  "primary_flight_dates": 91,
+  "primary_flight_campaigns": 91,
+  "primary_flight_dates_by_year": {
+    "2014": {
+      "records": 379,
+      "counts": 668,
+      "campaigns": 24
+    },
+    "2015": {
+      "records": 343,
+      "counts": 475,
+      "campaigns": 14
+    },
+    "2016": {
+      "records": 335,
+      "counts": 491,
+      "campaigns": 14
+    },
+    "2017": {
+      "records": 246,
+      "counts": 374,
+      "campaigns": 11
+    },
+    "2018": {
+      "records": 209,
+      "counts": 259,
+      "campaigns": 14
+    },
+    "2019": {
+      "records": 251,
+      "counts": 353,
+      "campaigns": 14
+    }
+  },
+  "note": "Counts are field records in repeated ESAS ship survey bins; not de-duplicated unique migrants."
+}

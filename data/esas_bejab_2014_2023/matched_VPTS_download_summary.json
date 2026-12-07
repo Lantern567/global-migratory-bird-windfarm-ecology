@@ -1,0 +1,426 @@
+{
+  "source": "Aloft BALTRAD daily VPTS public bucket",
+  "url_pattern": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/YYYY/bejab_vpts_YYYYMMDD.csv",
+  "survey_dates_requested": 57,
+  "survey_dates_downloaded_or_existing": 47,
+  "survey_dates_unavailable": [
+    {
+      "date": "2021-12-17",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20211217.csv"
+    },
+    {
+      "date": "2022-02-17",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220217.csv"
+    },
+    {
+      "date": "2022-03-25",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220325.csv"
+    },
+    {
+      "date": "2022-04-22",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220422.csv"
+    },
+    {
+      "date": "2022-05-27",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220527.csv"
+    },
+    {
+      "date": "2022-06-24",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220624.csv"
+    },
+    {
+      "date": "2022-07-29",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220729.csv"
+    },
+    {
+      "date": "2023-02-16",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230216.csv"
+    },
+    {
+      "date": "2023-02-17",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230217.csv"
+    },
+    {
+      "date": "2023-02-28",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230228.csv"
+    }
+  ],
+  "candidate_sample_records": 61,
+  "sample_metadata_query_failures": [],
+  "sampling_methods": {
+    "1": 61
+  },
+  "platform_classes": {
+    "30": 61
+  },
+  "transect_width_m": {
+    "300": 61
+  },
+  "primary_sampling": {
+    "true": 61
+  },
+  "downloads": [
+    {
+      "date": "2020-02-28",
+      "status": "DOWNLOADED",
+      "bytes": 1732249,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20200228.csv"
+    },
+    {
+      "date": "2020-06-26",
+      "status": "DOWNLOADED",
+      "bytes": 1830910,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20200626.csv"
+    },
+    {
+      "date": "2020-07-28",
+      "status": "DOWNLOADED",
+      "bytes": 1851021,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20200728.csv"
+    },
+    {
+      "date": "2020-08-24",
+      "status": "DOWNLOADED",
+      "bytes": 1849000,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20200824.csv"
+    },
+    {
+      "date": "2020-10-20",
+      "status": "DOWNLOADED",
+      "bytes": 1763411,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20201020.csv"
+    },
+    {
+      "date": "2020-10-21",
+      "status": "DOWNLOADED",
+      "bytes": 1571264,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20201021.csv"
+    },
+    {
+      "date": "2020-12-14",
+      "status": "DOWNLOADED",
+      "bytes": 1787353,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20201214.csv"
+    },
+    {
+      "date": "2021-02-19",
+      "status": "DOWNLOADED",
+      "bytes": 1945976,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20210219.csv"
+    },
+    {
+      "date": "2021-02-23",
+      "status": "DOWNLOADED",
+      "bytes": 1367726,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20210223.csv"
+    },
+    {
+      "date": "2021-02-24",
+      "status": "DOWNLOADED",
+      "bytes": 1910118,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20210224.csv"
+    },
+    {
+      "date": "2021-02-25",
+      "status": "DOWNLOADED",
+      "bytes": 1877611,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20210225.csv"
+    },
+    {
+      "date": "2021-03-26",
+      "status": "DOWNLOADED",
+      "bytes": 1839140,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20210326.csv"
+    },
+    {
+      "date": "2021-08-27",
+      "status": "DOWNLOADED",
+      "bytes": 1908860,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20210827.csv"
+    },
+    {
+      "date": "2021-09-27",
+      "status": "DOWNLOADED",
+      "bytes": 1798001,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20210927.csv"
+    },
+    {
+      "date": "2021-10-25",
+      "status": "DOWNLOADED",
+      "bytes": 1833513,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20211025.csv"
+    },
+    {
+      "date": "2021-12-17",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2021/bejab_vpts_20211217.csv"
+    },
+    {
+      "date": "2022-02-17",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220217.csv"
+    },
+    {
+      "date": "2022-03-25",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220325.csv"
+    },
+    {
+      "date": "2022-04-22",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220422.csv"
+    },
+    {
+      "date": "2022-05-27",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220527.csv"
+    },
+    {
+      "date": "2022-06-24",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220624.csv"
+    },
+    {
+      "date": "2022-07-29",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220729.csv"
+    },
+    {
+      "date": "2022-08-20",
+      "status": "DOWNLOADED",
+      "bytes": 1859239,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220820.csv"
+    },
+    {
+      "date": "2022-08-21",
+      "status": "DOWNLOADED",
+      "bytes": 1847915,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220821.csv"
+    },
+    {
+      "date": "2022-08-22",
+      "status": "DOWNLOADED",
+      "bytes": 1865681,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220822.csv"
+    },
+    {
+      "date": "2022-08-25",
+      "status": "DOWNLOADED",
+      "bytes": 1864813,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220825.csv"
+    },
+    {
+      "date": "2022-09-30",
+      "status": "DOWNLOADED",
+      "bytes": 1696477,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220930.csv"
+    },
+    {
+      "date": "2022-10-10",
+      "status": "DOWNLOADED",
+      "bytes": 1862214,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221010.csv"
+    },
+    {
+      "date": "2022-10-11",
+      "status": "DOWNLOADED",
+      "bytes": 1859369,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221011.csv"
+    },
+    {
+      "date": "2022-10-13",
+      "status": "DOWNLOADED",
+      "bytes": 1746327,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221013.csv"
+    },
+    {
+      "date": "2022-10-28",
+      "status": "DOWNLOADED",
+      "bytes": 1844457,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221028.csv"
+    },
+    {
+      "date": "2022-11-29",
+      "status": "DOWNLOADED",
+      "bytes": 1814061,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221129.csv"
+    },
+    {
+      "date": "2022-12-14",
+      "status": "DOWNLOADED",
+      "bytes": 1882867,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221214.csv"
+    },
+    {
+      "date": "2022-12-15",
+      "status": "DOWNLOADED",
+      "bytes": 1846142,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221215.csv"
+    },
+    {
+      "date": "2022-12-16",
+      "status": "DOWNLOADED",
+      "bytes": 1675866,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221216.csv"
+    },
+    {
+      "date": "2022-12-17",
+      "status": "DOWNLOADED",
+      "bytes": 1857109,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221217.csv"
+    },
+    {
+      "date": "2022-12-19",
+      "status": "DOWNLOADED",
+      "bytes": 1634955,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20221219.csv"
+    },
+    {
+      "date": "2023-01-27",
+      "status": "DOWNLOADED",
+      "bytes": 1854492,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230127.csv"
+    },
+    {
+      "date": "2023-02-15",
+      "status": "DOWNLOADED",
+      "bytes": 1784807,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230215.csv"
+    },
+    {
+      "date": "2023-02-16",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230216.csv"
+    },
+    {
+      "date": "2023-02-17",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230217.csv"
+    },
+    {
+      "date": "2023-02-28",
+      "status": "FAILED",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230228.csv"
+    },
+    {
+      "date": "2023-03-20",
+      "status": "DOWNLOADED",
+      "bytes": 1922867,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230320.csv"
+    },
+    {
+      "date": "2023-04-19",
+      "status": "DOWNLOADED",
+      "bytes": 1873647,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230419.csv"
+    },
+    {
+      "date": "2023-04-20",
+      "status": "DOWNLOADED",
+      "bytes": 1849184,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230420.csv"
+    },
+    {
+      "date": "2023-04-23",
+      "status": "DOWNLOADED",
+      "bytes": 1684484,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230423.csv"
+    },
+    {
+      "date": "2023-06-23",
+      "status": "DOWNLOADED",
+      "bytes": 1823238,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230623.csv"
+    },
+    {
+      "date": "2023-07-25",
+      "status": "DOWNLOADED",
+      "bytes": 1447317,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230725.csv"
+    },
+    {
+      "date": "2023-08-23",
+      "status": "DOWNLOADED",
+      "bytes": 1848004,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230823.csv"
+    },
+    {
+      "date": "2023-09-29",
+      "status": "DOWNLOADED",
+      "bytes": 1851639,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20230929.csv"
+    },
+    {
+      "date": "2023-10-26",
+      "status": "DOWNLOADED",
+      "bytes": 1801077,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20231026.csv"
+    },
+    {
+      "date": "2023-10-27",
+      "status": "DOWNLOADED",
+      "bytes": 1854225,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20231027.csv"
+    },
+    {
+      "date": "2023-10-30",
+      "status": "DOWNLOADED",
+      "bytes": 1696809,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20231030.csv"
+    },
+    {
+      "date": "2023-10-31",
+      "status": "DOWNLOADED",
+      "bytes": 1737414,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20231031.csv"
+    },
+    {
+      "date": "2023-11-29",
+      "status": "DOWNLOADED",
+      "bytes": 1810646,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20231129.csv"
+    },
+    {
+      "date": "2023-12-14",
+      "status": "DOWNLOADED",
+      "bytes": 1881326,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20231214.csv"
+    },
+    {
+      "date": "2023-12-15",
+      "status": "DOWNLOADED",
+      "bytes": 1854494,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2023/bejab_vpts_20231215.csv"
+    }
+  ]
+}

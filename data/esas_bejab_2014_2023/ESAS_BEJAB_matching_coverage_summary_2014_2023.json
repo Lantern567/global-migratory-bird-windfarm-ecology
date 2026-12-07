@@ -1,0 +1,56 @@
+{
+  "period": "2014-2023",
+  "radar": "BEJAB/Jabbeke; one radar station paired to Belgian Belgica vessel surveys",
+  "spatial_counts": {
+    "all_ESAS_position_records_in_Belgian_public_campaigns": 30143,
+    "positions_within_5_35km": 14259,
+    "share_within_5_35km": 0.4730451514447799,
+    "positions_within_5_50km": 25668,
+    "share_within_5_50km": 0.8515409879574031,
+    "positions_35_50km": 11409,
+    "campaigns_5_35km_2014_2023": 154,
+    "campaigns_5_50km": 168,
+    "additional_campaigns_5_50km": 14
+  },
+  "main_5_35km": {
+    "survey_dates_with_bird_records": 150,
+    "radar_files_available": 116,
+    "exactly_matched_dates": 112,
+    "dates_without_file": 34,
+    "dates_with_file_but_no_exact_match": 4,
+    "survey_windows": 2204,
+    "matched_15min_windows": 1459,
+    "window_match_fraction": 0.661978221415608,
+    "flight_observation_rows": 3536,
+    "flight_record_counts_not_unique": 5207,
+    "matched_flight_observation_rows": 2258,
+    "matched_flight_record_counts_not_unique": 3418,
+    "spearman_rho": 0.00399969470157985,
+    "p_value": 0.8786778884086044,
+    "cluster_bootstrap_95_ci": [
+      -0.0741353152650224,
+      0.08237217279421033
+    ]
+  },
+  "sensitivity_5_50km": {
+    "survey_dates_with_bird_records": 163,
+    "radar_files_available": 127,
+    "exactly_matched_dates": 123,
+    "dates_without_file": 36,
+    "dates_with_file_but_no_exact_match": 4,
+    "survey_windows": 3626,
+    "matched_15min_windows": 2487,
+    "window_match_fraction": 0.6858797573083287,
+    "flight_observation_rows": 5339,
+    "flight_record_counts_not_unique": 7714,
+    "matched_flight_observation_rows": 3480,
+    "matched_flight_record_counts_not_unique": 5160,
+    "spearman_rho": 0.0305055678524083,
+    "p_value": 0.12828577882498773,
+    "cluster_bootstrap_95_ci": [
+      -0.03449086853374298,
+      0.0946108814618629
+    ]
+  },
+  "interpretation": "ESAS is real vessel-survey observation/estimate data but counts are not detection-corrected, may repeat individuals, and measure a sampled transect rather than the full radar volume. Neither spatial range yields a validated site density or annual death count."
+}

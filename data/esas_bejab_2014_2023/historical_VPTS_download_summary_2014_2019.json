@@ -1,0 +1,492 @@
+{
+  "period": "2014-2019; all bird-record days with available VPTS",
+  "source_selection": "BALTRAD preferred when same daily key exists; otherwise UVA",
+  "requested_survey_dates": 69,
+  "downloaded_or_existing": 69,
+  "failures": [],
+  "files": [
+    {
+      "date": "2014-02-04",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1958645,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140204.csv"
+    },
+    {
+      "date": "2014-02-26",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1974425,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140226.csv"
+    },
+    {
+      "date": "2014-03-20",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1966138,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140320.csv"
+    },
+    {
+      "date": "2014-03-21",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1760491,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140321.csv"
+    },
+    {
+      "date": "2014-04-01",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1982201,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140401.csv"
+    },
+    {
+      "date": "2014-04-02",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1950527,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140402.csv"
+    },
+    {
+      "date": "2014-04-25",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1775892,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140425.csv"
+    },
+    {
+      "date": "2014-08-26",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1731306,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140826.csv"
+    },
+    {
+      "date": "2014-09-08",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1855028,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140908.csv"
+    },
+    {
+      "date": "2014-09-09",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1853266,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140909.csv"
+    },
+    {
+      "date": "2014-09-10",
+      "source": "uva",
+      "status": "DOWNLOADED",
+      "bytes": 1802479,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140910.csv"
+    },
+    {
+      "date": "2014-09-11",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1881531,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140911.csv"
+    },
+    {
+      "date": "2014-09-26",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1855718,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140926.csv"
+    },
+    {
+      "date": "2014-10-29",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1878190,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20141029.csv"
+    },
+    {
+      "date": "2014-10-30",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1961478,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20141030.csv"
+    },
+    {
+      "date": "2014-10-31",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1898531,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20141031.csv"
+    },
+    {
+      "date": "2014-11-17",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1906762,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20141117.csv"
+    },
+    {
+      "date": "2014-11-18",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1837109,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20141118.csv"
+    },
+    {
+      "date": "2014-11-24",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1820953,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20141124.csv"
+    },
+    {
+      "date": "2015-02-27",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1951399,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150227.csv"
+    },
+    {
+      "date": "2015-03-20",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1214211,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150320.csv"
+    },
+    {
+      "date": "2015-04-21",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1896239,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150421.csv"
+    },
+    {
+      "date": "2015-04-22",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1908981,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150422.csv"
+    },
+    {
+      "date": "2015-05-21",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1861708,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150521.csv"
+    },
+    {
+      "date": "2015-08-28",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1856472,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150828.csv"
+    },
+    {
+      "date": "2015-09-24",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1455058,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150924.csv"
+    },
+    {
+      "date": "2015-09-25",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1803756,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150925.csv"
+    },
+    {
+      "date": "2015-10-23",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1849731,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20151023.csv"
+    },
+    {
+      "date": "2016-02-16",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1261349,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20160216.csv"
+    },
+    {
+      "date": "2016-02-17",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1766761,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20160217.csv"
+    },
+    {
+      "date": "2016-02-29",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1744067,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20160229.csv"
+    },
+    {
+      "date": "2016-03-17",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1770971,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20160317.csv"
+    },
+    {
+      "date": "2016-03-18",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1723990,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20160318.csv"
+    },
+    {
+      "date": "2016-04-29",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1742712,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20160429.csv"
+    },
+    {
+      "date": "2016-08-18",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1695045,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20160818.csv"
+    },
+    {
+      "date": "2016-09-30",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1691797,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20160930.csv"
+    },
+    {
+      "date": "2016-10-27",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1685490,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2016/bejab_vpts_20161027.csv"
+    },
+    {
+      "date": "2017-02-27",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1667025,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20170227.csv"
+    },
+    {
+      "date": "2017-03-24",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1624945,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20170324.csv"
+    },
+    {
+      "date": "2017-04-27",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1703141,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20170427.csv"
+    },
+    {
+      "date": "2017-05-22",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1815375,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20170522.csv"
+    },
+    {
+      "date": "2017-08-17",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1754575,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20170817.csv"
+    },
+    {
+      "date": "2017-08-31",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1691157,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20170831.csv"
+    },
+    {
+      "date": "2017-09-29",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1867679,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20170929.csv"
+    },
+    {
+      "date": "2017-10-13",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1923787,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20171013.csv"
+    },
+    {
+      "date": "2018-02-26",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1961661,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2018/bejab_vpts_20180226.csv"
+    },
+    {
+      "date": "2018-03-22",
+      "source": "uva",
+      "status": "EXISTS",
+      "bytes": 1801355,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2018/bejab_vpts_20180322.csv"
+    },
+    {
+      "date": "2018-06-01",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1151042,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20180601.csv"
+    },
+    {
+      "date": "2018-07-30",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1296734,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20180730.csv"
+    },
+    {
+      "date": "2018-08-22",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1379029,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20180822.csv"
+    },
+    {
+      "date": "2018-08-23",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1510070,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20180823.csv"
+    },
+    {
+      "date": "2018-09-12",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1433791,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20180912.csv"
+    },
+    {
+      "date": "2018-09-13",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1526747,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20180913.csv"
+    },
+    {
+      "date": "2018-10-16",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1207256,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20181016.csv"
+    },
+    {
+      "date": "2018-10-17",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1170067,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20181017.csv"
+    },
+    {
+      "date": "2018-11-23",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1454908,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20181123.csv"
+    },
+    {
+      "date": "2018-11-27",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1422498,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20181127.csv"
+    },
+    {
+      "date": "2018-12-18",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1202815,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2018/bejab_vpts_20181218.csv"
+    },
+    {
+      "date": "2019-02-01",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1497563,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190201.csv"
+    },
+    {
+      "date": "2019-02-25",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1502993,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190225.csv"
+    },
+    {
+      "date": "2019-02-27",
+      "source": "baltrad",
+      "status": "DOWNLOADED",
+      "bytes": 1349068,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190227.csv"
+    },
+    {
+      "date": "2019-03-21",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1187683,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190321.csv"
+    },
+    {
+      "date": "2019-03-29",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1588532,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190329.csv"
+    },
+    {
+      "date": "2019-04-26",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1514771,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190426.csv"
+    },
+    {
+      "date": "2019-05-24",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1331849,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190524.csv"
+    },
+    {
+      "date": "2019-08-30",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1538595,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190830.csv"
+    },
+    {
+      "date": "2019-09-09",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1550728,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190909.csv"
+    },
+    {
+      "date": "2019-09-10",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1549163,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190910.csv"
+    },
+    {
+      "date": "2019-10-25",
+      "source": "baltrad",
+      "status": "EXISTS",
+      "bytes": 1806844,
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20191025.csv"
+    }
+  ]
+}
