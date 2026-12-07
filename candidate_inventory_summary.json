@@ -1,0 +1,28 @@
+{
+  "api_campaign_request": "https://esas.ices.dk/api/getCampaignRecords?country=BE&year=2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023&dataAccess=Public&limit=10000&offset=0",
+  "public_campaign_count": 394,
+  "campaigns_with_positions_fetched": 394,
+  "position_query_failures": [],
+  "position_records_fetched": 43644,
+  "positions_5_35km_BEJAB": 19341,
+  "candidate_campaign_count": 372,
+  "candidate_campaigns_by_year": {
+    "2008": 44,
+    "2009": 47,
+    "2010": 26,
+    "2011": 30,
+    "2012": 37,
+    "2013": 34,
+    "2014": 25,
+    "2015": 14,
+    "2016": 14,
+    "2017": 11,
+    "2018": 14,
+    "2019": 15,
+    "2020": 7,
+    "2021": 9,
+    "2022": 23,
+    "2023": 22
+  },
+  "note": "ESAS position time is UTC per official data model; candidate status is spatial only pending bird-record and VPTS temporal matching."
+}
