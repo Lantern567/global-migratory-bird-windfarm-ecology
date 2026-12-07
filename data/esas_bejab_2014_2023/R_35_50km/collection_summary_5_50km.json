@@ -1,0 +1,23 @@
+{
+  "radius": "5-50 km; primary sensitivity, preserving 5-35 km as main analysis",
+  "positions": 25668,
+  "campaigns": 168,
+  "campaign_dates": 163,
+  "observation_rows_in_range": 53946,
+  "bird_records": 53946,
+  "primary_flight_records": 5339,
+  "primary_flight_counts_not_unique": 7714.0,
+  "additional_sample_campaigns_queried": 14,
+  "sample_methods": {
+    "1": 154,
+    "1": 14
+  },
+  "platform_classes": {
+    "30": 154,
+    "30": 14
+  },
+  "transect_width_m": {
+    "300": 168
+  },
+  "api_errors": []
+}

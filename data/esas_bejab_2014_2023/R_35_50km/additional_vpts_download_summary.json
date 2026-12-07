@@ -1,0 +1,106 @@
+{
+  "requested_additional_dates": 14,
+  "dates_with_vpts": 12,
+  "missing_dates": [
+    "2015-01-27",
+    "2019-12-19"
+  ],
+  "files": [
+    {
+      "date": "2014-04-03",
+      "source": "uva",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140403.csv",
+      "relative_path": "原始VPTS逐日/uva/2014/bejab_vpts_20140403.csv",
+      "bytes": 1952416,
+      "status": "EXISTS"
+    },
+    {
+      "date": "2014-04-04",
+      "source": "uva",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20140404.csv",
+      "relative_path": "原始VPTS逐日/uva/2014/bejab_vpts_20140404.csv",
+      "bytes": 1940218,
+      "status": "EXISTS"
+    },
+    {
+      "date": "2014-11-19",
+      "source": "uva",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2014/bejab_vpts_20141119.csv",
+      "relative_path": "原始VPTS逐日/uva/2014/bejab_vpts_20141119.csv",
+      "bytes": 1924629,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2015-02-25",
+      "source": "uva",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2015/bejab_vpts_20150225.csv",
+      "relative_path": "原始VPTS逐日/uva/2015/bejab_vpts_20150225.csv",
+      "bytes": 1948132,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2017-10-12",
+      "source": "uva",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/uva/daily/bejab/2017/bejab_vpts_20171012.csv",
+      "relative_path": "原始VPTS逐日/uva/2017/bejab_vpts_20171012.csv",
+      "bytes": 1910341,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2019-01-31",
+      "source": "baltrad",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190131.csv",
+      "relative_path": "原始VPTS逐日/baltrad/2019/bejab_vpts_20190131.csv",
+      "bytes": 1450618,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2019-04-24",
+      "source": "baltrad",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190424.csv",
+      "relative_path": "原始VPTS逐日/baltrad/2019/bejab_vpts_20190424.csv",
+      "bytes": 1554979,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2019-08-20",
+      "source": "baltrad",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20190820.csv",
+      "relative_path": "原始VPTS逐日/baltrad/2019/bejab_vpts_20190820.csv",
+      "bytes": 1185246,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2019-11-21",
+      "source": "baltrad",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2019/bejab_vpts_20191121.csv",
+      "relative_path": "原始VPTS逐日/baltrad/2019/bejab_vpts_20191121.csv",
+      "bytes": 1842705,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2020-12-15",
+      "source": "baltrad",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20201215.csv",
+      "relative_path": "原始VPTS逐日/baltrad/2020/bejab_vpts_20201215.csv",
+      "bytes": 1894086,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2020-12-16",
+      "source": "baltrad",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2020/bejab_vpts_20201216.csv",
+      "relative_path": "原始VPTS逐日/baltrad/2020/bejab_vpts_20201216.csv",
+      "bytes": 1879409,
+      "status": "DOWNLOADED"
+    },
+    {
+      "date": "2022-08-21",
+      "source": "baltrad",
+      "url": "https://aloftdata.s3-eu-west-1.amazonaws.com/baltrad/daily/bejab/2022/bejab_vpts_20220821.csv",
+      "relative_path": "原始VPTS逐日/baltrad/2022/bejab_vpts_20220821.csv",
+      "bytes": 1847915,
+      "status": "DOWNLOADED"
+    }
+  ]
+}
